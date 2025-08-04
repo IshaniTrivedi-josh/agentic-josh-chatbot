@@ -1,0 +1,6 @@
+langgraph
+langchain
+chromadb
+requests
+beautifulsoup4
+ollama
